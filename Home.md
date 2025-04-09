@@ -116,4 +116,28 @@ Imagem 3: Diagrama de Classe e Domínio
 
 ### 3.5	Requisitos Funcionais
 
+| ID RF | Descrição                                                                 |
+|-------|---------------------------------------------------------------------------|
+| RF01  | O sistema deve permitir o cadastro de funcionários e supervisores        |
+| RF02  | O sistema deve permitir o supervisor solicitar alocação                  |
+| RF03  | O sistema deve verificar disponibilidade e qualificação automaticamente  |
+| RF04  | O sistema deve permitir ao supervisor aprovar ou reajustar alocações     |
+| RF05  | O sistema deve notificar automaticamente o funcionário sobre a alocação  |
+| RF06  | O sistema deve permitir visualização de escalas e relatórios             |
+| RF07  | O sistema deve calcular a demanda de funcionários por setor              |
+| RF08  | O funcionário pode atualizar suas qualificações                           |
+| RF09  | O sistema deve registrar o status de cada alocação                       |
+| RF10  | O sistema deve gerar relatórios de produtividade e utilização            |
+
 ### 3.6	Requisitos Não Funcionais
+
+| ID RF  | Descrição                                                                 | Classificação    |
+|--------|---------------------------------------------------------------------------|------------------|
+| RNF01  | O sistema deve estar disponível 99.9% do tempo                            | Disponibilidade  |
+| RNF02  | O sistema deve ser responsivo e acessível via navegador web              | Usabilidade      |
+| RNF03  | Os dados devem ser salvos em banco relacional (ex: PostgreSQL)           | Armazenamento    |
+| RNF04  | A autenticação deve ser segura (com senha criptografada)                 | Segurança        |
+| RNF05  | A interface deve ser amigável e intuitiva                                 | Usabilidade      |
+| RNF06  | As operações críticas devem responder em até 2 segundos                  | Desempenho       |
+| RNF07  | Deve haver logs de todas as ações dos usuários                           | Rastreabilidade  |
+| RNF08  | O sistema deve ser compatível com navegadores modernos                   | Compatibilidade  |
