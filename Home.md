@@ -107,6 +107,7 @@ Imagem 3: Diagrama de Classe e Domínio
 
 ![image](https://github.com/user-attachments/assets/ce62305a-33b6-44a7-830c-fb6e2ddae296)
 
+Imagem 4: Diagrama de Classe de Uso
 
 ### 3.2	Especificação do Cenário de Caso de Uso
 
@@ -201,6 +202,10 @@ Imagem 3: Diagrama de Classe e Domínio
 | **Pós-condições**   | Relatório enviado com sucesso à Equipe de Vendas.                            |
 
 ### 3.3	Diagrama de Estados
+
+![Diagrama de Estados](https://github.com/user-attachments/assets/21496e51-2823-4b4c-ab68-0143bc123ad6)
+
+Imagem 5: Diagrama de Estados
 
 ### 3.4	Protótipo
 
