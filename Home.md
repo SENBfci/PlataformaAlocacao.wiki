@@ -50,7 +50,7 @@ Atualmente, a gestão da alocação de funcionários ocorre da seguinte forma:
 3. Mudanças de turno ocorrem sem planejamento adequado.
 4. O registro de horas trabalhadas é manual e propenso a erros.
 
-![image](https://github.com/user-attachments/assets/7e4092bc-c2f8-4f67-a487-6297042f530c)
+![Diagrama BPMN As Is](https://github.com/user-attachments/assets/6dccbf3c-99db-4b76-9ef3-e49442076b43)
 
 Imagem 1: Diagrama BPMN “As is”
 
