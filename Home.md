@@ -84,7 +84,7 @@ Imagem 2: Diagrama BPMN “To be”
 
 ### 2.2 Diagrama de Classes de Domínio
 
-![image](https://github.com/user-attachments/assets/4f6feec8-fbea-41dd-8586-e16f11faf16f)
+![image](https://github.com/user-attachments/assets/ddeeb05e-ca01-4d2d-9911-22f336d09b24)
 
 Imagem 3: Diagrama de Classe e Domínio
 
