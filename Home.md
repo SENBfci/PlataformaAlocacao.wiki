@@ -104,7 +104,9 @@ Imagem 3: Diagrama de Classe e Domínio
 # 3 Casos de Uso e Requisitos
 
 ### 3.1	Diagrama de Casos de Uso 
-![image](https://github.com/user-attachments/assets/62f9d2e0-b712-4276-8c51-87bb8d997e9f)
+
+![image](https://github.com/user-attachments/assets/ce62305a-33b6-44a7-830c-fb6e2ddae296)
+
 
 ### 3.2	Especificação do Cenário de Caso de Uso
 
