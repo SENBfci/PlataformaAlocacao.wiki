@@ -101,3 +101,17 @@ Imagem 3: Diagrama de Classe e Domínio
 | Alocacao             | Registra a designação de um funcionário para um papel, em uma etapa, setor e turno. |
 
 
+# 3 Casos de Uso e Requisitos
+
+### 3.1	Diagrama de Casos de Uso 
+![image](https://github.com/user-attachments/assets/62f9d2e0-b712-4276-8c51-87bb8d997e9f)
+
+### 3.2	Especificação do Cenário de Caso de Uso
+
+### 3.3	Diagrama de Estados
+
+### 3.4	Protótipo
+
+### 3.5	Requisitos Funcionais
+
+### 3.6	Requisitos Não Funcionais
