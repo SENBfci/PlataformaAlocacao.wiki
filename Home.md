@@ -110,6 +110,96 @@ Imagem 3: Diagrama de Classe e Domínio
 
 ### 3.2	Especificação do Cenário de Caso de Uso
 
+#### UC01 - Verificar Disponibilidade
+
+| **Item**            | **Descrição**                                                                 |
+|---------------------|-------------------------------------------------------------------------------|
+| **Atores**          | Supervisor, Funcionário                                                      |
+| **Pré-condições**   | Usuário deve estar autenticado no sistema.                                   |
+| **Fluxo Principal** | 1. O usuário acessa a função de verificação.  <br> 2. O sistema exibe a disponibilidade de funcionários. |
+| **Fluxo Alternativo** | 1a. Em caso de erro, o sistema exibe mensagem de falha.                     |
+| **Pós-condições**   | Usuário visualiza a disponibilidade atualizada.                              |
+
+---
+
+#### UC02 - Reajustar Alocação
+
+| **Item**            | **Descrição**                                                                 |
+|---------------------|-------------------------------------------------------------------------------|
+| **Atores**          | Supervisor                                                                   |
+| **Pré-condições**   | Usuário autenticado e acesso à alocação.                                     |
+| **Fluxo Principal** | 1. O supervisor escolhe uma alocação.  <br> 2. Realiza os ajustes.  <br> 3. Confirma alteração. |
+| **Fluxo Alternativo** | 2a. Caso a alocação não esteja disponível, é exibido aviso.                |
+| **Pós-condições**   | Alocação alterada e atualizada no sistema.                                   |
+
+
+## UC03 - Gerar Relatório
+
+| **Item**            | **Descrição**                                                                 |
+|---------------------|-------------------------------------------------------------------------------|
+| **Atores**          | Supervisor                                                                   |
+| **Pré-condições**   | Supervisor autenticado.                                                      |
+| **Fluxo Principal** | 1. O supervisor solicita relatório.  <br> 2. O sistema gera e exibe o documento. |
+| **Fluxo Alternativo** | 1a. Caso não haja dados suficientes, sistema notifica.                     |
+| **Pós-condições**   | Relatório gerado e disponível para visualização ou download.                 |
+
+---
+
+## UC04 - Aprovar Alocação
+
+| **Item**            | **Descrição**                                                                 |
+|---------------------|-------------------------------------------------------------------------------|
+| **Atores**          | Supervisor                                                                   |
+| **Pré-condições**   | Alocação deve estar em estado pendente.                                      |
+| **Fluxo Principal** | 1. Supervisor visualiza lista de alocações pendentes.  <br> 2. Aprova uma alocação. |
+| **Fluxo Alternativo** | 1a. Nenhuma alocação pendente encontrada.                                  |
+| **Pós-condições**   | Alocação aprovada e registrada.                                              |
+
+
+## UC05 - Processar Alocação
+
+| **Item**            | **Descrição**                                                                 |
+|---------------------|-------------------------------------------------------------------------------|
+| **Atores**          | Sistema                                                                      |
+| **Pré-condições**   | Alocação aprovada pelo supervisor.                                           |
+| **Fluxo Principal** | 1. Sistema processa a alocação.  <br> 2. Atualiza os registros.              |
+| **Fluxo Alternativo** | 1a. Em caso de erro de sistema, operação é registrada como falha.          |
+| **Pós-condições**   | Alocação processada automaticamente.                                         |
+
+---
+
+## UC06 - Enviar Notificação
+
+| **Item**            | **Descrição**                                                                 |
+|---------------------|-------------------------------------------------------------------------------|
+| **Atores**          | Sistema                                                                      |
+| **Pré-condições**   | Alocação processada.                                                         |
+| **Fluxo Principal** | 1. Sistema identifica usuário afetado.  <br> 2. Envia notificação sobre a alocação. |
+| **Fluxo Alternativo** | 1a. Falha no envio gera registro de erro.                                  |
+| **Pós-condições**   | Usuário é notificado.                                                        |
+
+---
+
+## UC07 - Receber Notificação
+
+| **Item**            | **Descrição**                                                                 |
+|---------------------|-------------------------------------------------------------------------------|
+| **Atores**          | Funcionário                                                                  |
+| **Pré-condições**   | Notificação enviada pelo sistema.                                            |
+| **Fluxo Principal** | 1. Funcionário acessa o sistema.  <br> 2. Visualiza notificação recebida.     |
+| **Fluxo Alternativo** | 1a. Funcionário não acessa a notificação.                                  |
+| **Pós-condições**   | Notificação lida e interpretada pelo funcionário.                            |
+
+## UC08 - Enviar Relatório de Vendas
+
+| **Item**            | **Descrição**                                                                 |
+|---------------------|-------------------------------------------------------------------------------|
+| **Atores**          | Equipe de Vendas, Supervisor, Sistema                                                          |
+| **Pré-condições**   | Supervisor autenticado e relatório gerado                                    |
+| **Fluxo Principal** | 1. O supervisor solicita o envio do relatório de vendas.  <br> 2. A Equipe de vendas envia o relatório para o Supervisor. <br> 2. Supervisor faz upload do relatório no Sistema. |
+| **Fluxo Alternativo** | 2a. Em caso de falha no envio, o sistema exibe uma mensagem de erro.        |
+| **Pós-condições**   | Relatório enviado com sucesso à Equipe de Vendas.                            |
+
 ### 3.3	Diagrama de Estados
 
 ### 3.4	Protótipo
