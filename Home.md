@@ -77,7 +77,7 @@ Com a implantação da plataforma, o fluxo de trabalho será otimizado:
 4. A escala de trabalho será gerenciada digitalmente.
 5. Os funcionários receberão notificações automáticas sobre suas alocações.
 
-![image](https://github.com/user-attachments/assets/8020a32d-a1aa-4951-9e4d-2de6bbffebfe)
+![Diagrama BPMN TO BE](https://github.com/user-attachments/assets/26dc41e8-da66-4a41-9cef-0f71df775c7e)
 
 Imagem 2: Diagrama BPMN “To be”
 
