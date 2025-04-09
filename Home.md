@@ -41,7 +41,7 @@ Atualmente, a alocação de funcionários é realizada de forma manual ou por pl
 - Dificuldade na gestão de turnos e escalas.
 - Impacto negativo na produtividade e no tempo de processamento de mercadorias.
 
-O sistema proposto visa solucionar essas deficiências por meio de automação e distribuição otimizada da equipe.
+O sistema proposto visa solucionar essas deficiências por meio de uma plataforma automatizada, capaz de distribuir a equipe de forma inteligente, dinâmica e automatizada, diminuindo todo o esforço do Gerente de Operações que só precisará confirmar a alocação, todo o trabalho de planilhas, organizar, comunicar os funcionários será executado pelo sistema.
 
 ### 1.2 Visão Atual do Negócio
 Atualmente, a gestão da alocação de funcionários ocorre da seguinte forma:
