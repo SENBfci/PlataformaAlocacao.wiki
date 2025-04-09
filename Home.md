@@ -196,7 +196,7 @@ Imagem 3: Diagrama de Classe e Domínio
 |---------------------|-------------------------------------------------------------------------------|
 | **Atores**          | Equipe de Vendas, Supervisor, Sistema                                                          |
 | **Pré-condições**   | Supervisor autenticado e relatório gerado                                    |
-| **Fluxo Principal** | 1. O supervisor solicita o envio do relatório de vendas.  <br> 2. A Equipe de vendas envia o relatório para o Supervisor. <br> 2. Supervisor faz upload do relatório no Sistema. |
+| **Fluxo Principal** | 1. O supervisor solicita o envio do relatório de vendas.  <br> 2. A Equipe de vendas envia o relatório para o Supervisor. <br> 3. Supervisor faz upload do relatório no Sistema. |
 | **Fluxo Alternativo** | 2a. Em caso de falha no envio, o sistema exibe uma mensagem de erro.        |
 | **Pós-condições**   | Relatório enviado com sucesso à Equipe de Vendas.                            |
 
