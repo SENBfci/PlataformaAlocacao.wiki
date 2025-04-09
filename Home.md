@@ -88,12 +88,16 @@ Imagem 2: Diagrama BPMN “To be”
 
 Imagem 3: Diagrama de Classe e Domínio
 
-| **Nome da Classe** | **Descrição** |
-|---|---|
-| **Supervisor** | Gerencia o sistema e as alocações. |
-| **Funcionário** | Representa um trabalhador do centro de triagem, com cargo, qualificações e disponibilidade. |
-| **Setor** | Define um setor dentro do centro de triagem com uma quantidade necessária de funcionários. |
-| **Turno** | Representa um período de trabalho com início e fim definidos. |
-| **Alocação** | Relaciona um funcionário a um setor e turno. |
-| **Sistema** | Responsável pelo processamento das alocações e envio de notificações. |
+| Nome da Classe       | Descrição                                                                 |
+|----------------------|---------------------------------------------------------------------------|
+| ProcessoLogistico    | Representa o fluxo completo de atividades dentro do centro de triagem.    |
+| Etapa                | Define uma etapa específica do processo logístico (ex: Separação, Conferência). |
+| Papel                | Representa uma função a ser executada em uma Etapa (ex: Conferente, Embalador). |
+| Supervisor           | Responsável por aprovar e ajustar as alocações de funcionários aos papéis. |
+| Funcionario          | Representa um trabalhador, vinculado a um cargo e alocado a papéis conforme necessidade. |
+| Cargo                | Representa o cargo do funcionário (ex: Operador, Conferente, Líder).       |
+| Turno                | Período de trabalho com data, jornada e tipo (ex: Diurno, Noturno).       |
+| Setor                | Unidade física ou funcional dentro do centro de triagem.                  |
+| Alocacao             | Registra a designação de um funcionário para um papel, em uma etapa, setor e turno. |
+
 
