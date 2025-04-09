@@ -209,6 +209,19 @@ Imagem 5: Diagrama de Estados
 
 ### 3.4	Protótipo
 
+#### Dashboard Principal
+![image](https://github.com/user-attachments/assets/b8a7e600-4196-4a4f-baf6-69c5e9eab8b9)
+
+#### Aba de Gestão de Alocações
+![image](https://github.com/user-attachments/assets/4b8fabf1-c5df-4b9a-bd20-c99349a24eeb)
+
+#### Aba referente ao Relatório de vendas que foi feito o Uploado par o sistema
+![image](https://github.com/user-attachments/assets/cb5011e1-ca1c-4d5c-aad5-00c01ef9202a)
+
+#### Aba de Notificações
+![image](https://github.com/user-attachments/assets/d9175ffa-88c1-4126-96a1-c5b53b76e577)
+
+
 ### 3.5	Requisitos Funcionais
 
 | ID RF | Descrição                                                                 |
